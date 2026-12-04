@@ -171,31 +171,50 @@
             </div>
             <p>Every installation is handled by our own trained technicians — from wiring and mounting to final testing and handover.</p>
           </div>
-          <div class="gallery">
-            <figure class="gallery-item tall">
+          <div class="carousel" id="projectCarousel" aria-roledescription="carousel" aria-label="Recent project photos">
+            <div class="carousel-top">
+              <p class="carousel-hint">Swipe or use the arrows to explore</p>
+              <div class="carousel-controls">
+                <button class="carousel-arrow" id="carouselPrev" type="button" aria-label="Previous project">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button class="carousel-arrow" id="carouselNext" type="button" aria-label="Next project">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="carousel-viewport" id="carouselViewport" tabindex="0">
+              <div class="carousel-track" id="carouselTrack">
+            <figure class="carousel-slide">
               <img src="assets/4963d98d-488e-4fc0-b560-761d5e10f2ef.jpg" alt="GoodWe hybrid inverter and battery installed on a wall" loading="lazy" />
               <figcaption>Hybrid inverter &amp; battery setup</figcaption>
             </figure>
-            <figure class="gallery-item">
+            <figure class="carousel-slide">
               <img src="assets/303e236d-5842-46f5-be08-4b7df495b9d0.jpg" alt="Clients beside a newly installed solar inverter system" loading="lazy" />
               <figcaption>Happy clients, clean energy</figcaption>
             </figure>
-            <figure class="gallery-item">
+            <figure class="carousel-slide">
               <img src="assets/25e73665-faf4-47c0-82ee-430cd2fe577b.jpg" alt="Growatt inverters and battery units installed in a solar power setup" loading="lazy" />
               <figcaption>Growatt inverter installation</figcaption>
             </figure>
-            <figure class="gallery-item tall">
+            <figure class="carousel-slide">
               <img src="assets/8c995d26-36d8-4667-a5ee-dcc5250f2660.jpg" alt="Technician adjusting a solar inverter during servicing" loading="lazy" />
               <figcaption>On-site servicing &amp; maintenance</figcaption>
             </figure>
-            <figure class="gallery-item">
+            <figure class="carousel-slide">
               <img src="assets/3508cf65-6e54-44b3-9e92-b9c26f26cacf.jpg" alt="Al Salhia team member at a solar energy trade display" loading="lazy" />
               <figcaption>Trusted solar brand partner</figcaption>
             </figure>
-            <figure class="gallery-item">
+            <figure class="carousel-slide">
               <img src="assets/350e30ce-3b35-46e8-9b06-f9eb44ede2e0.jpg" alt="Two satisfied customers giving a thumbs up after installation" loading="lazy" />
               <figcaption>Another successful handover</figcaption>
             </figure>
+              </div>
+            </div>
+            <div class="carousel-bottom">
+              <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Choose a project"></div>
+              <span class="carousel-counter" id="carouselCounter">01 / 06</span>
+            </div>
           </div>
         </section>
 
